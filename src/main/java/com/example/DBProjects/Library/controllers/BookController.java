@@ -30,8 +30,15 @@ public class BookController implements Serializable {
         return "books/details";
     }
 
-    @GetMapping("{id}")
-    public String delete(@PathVariable Long id, ModelMap model){
-        model.addAttribute("book", service.delete(id));
+    @GetMapping("{id}/delete")
+    public String Confirmation(@PathVariable Long id, ModelMap model){
+        model.addAttribute("book", service.findById(id));
+        return "books/confirm-delete";
+    }
+
+    @PostMapping("{id}/delete")
+    public String delete(@PathVariable Long id){
+        service.delete(id);
+        return "redirect:/books";
     }
 }

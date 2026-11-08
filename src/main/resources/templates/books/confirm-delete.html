@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmar remoção - Biblioteca</title>
+</head>
+<body>
+    <h1>Confirmação de Exclusão</h1>
+
+    <p>Tem certeza de que quer remover este livro?</p>
+
+    <div th:insert="~{fragments/book/bookDetails :: bookDetails(${book}, false)} "></div>
+
+    <form method="post"
+      th:action="@{/books/{id}/delete(id=${book.id})}">
+    <button type="submit">Confirmar remoção</button>
+    <a th:href="@{/books}">Cancelar</a>
+    </form>
+</body>
+</html>
