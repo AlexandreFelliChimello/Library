@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+</head>
+<body>
+    <div th:fragment= "bookDetails(book)">
+        <strong th:text="'Título: ' + ${book.title} " >Título</strong><br>
+        <span th:text="'Preço: ' + 'R$ ' + ${book.price}">Preço</span><br>
+        <span th:text="'Páginas: ' + ${book.pages}">Páginas</span><br>
+        <span th:text="'Status: ' + ${book.status}">Status</span><br>
+        <span th:text="'Estoque: ' + ${book.stock}">Stock</span><br>
+        <span th:text="'Material: ' + ${book.material}">Material</span><br>
+    </div>
+</body>
+</html>

@@ -1,4 +1,4 @@
-package com.example.DBProjects.Library.resources;
+package com.example.DBProjects.Library.controllers;
 
 import com.example.DBProjects.Library.entities.Author;
 import com.example.DBProjects.Library.services.AuthorService;

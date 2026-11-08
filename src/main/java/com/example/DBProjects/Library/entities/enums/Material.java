@@ -3,8 +3,7 @@ package com.example.DBProjects.Library.entities.enums;
 public enum Material {
 
     PHYSICAL(1),
-    READING(2),
-    NOT_READ(3);
+    KINDLE(2);
 
     private final int code;
 

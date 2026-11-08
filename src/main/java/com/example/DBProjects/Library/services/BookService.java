@@ -16,11 +16,24 @@ public class BookService implements Serializable {
     @Autowired
     private BookRepository repository;
 
-    public Book findById(Long id){
+    public Book findById(Long id) {
         Optional<Book> obj = repository.findById(id);
         return obj.orElseThrow(() -> new ResourceNotFoundException("Id not found"));
 
     }
 
-    public List<Book> findAll(){ return repository.findAll();}
+    public List<Book> findAll() {
+        return repository.findAll();
+    }
+
+    public Long count() {
+        return repository.count();
+    }
+
+    public void delete(Long id) {
+        Book book = findById(id);
+        repository.delete(book);
+    }
+
+
 }

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+</head>
+<body>
+<h1>Livro </h1>
+
+<ul>
+    <li th:insert="~{fragments/book/bookDetails :: bookDetails(${book})}">
+    </li>
+</ul>
+</body>
+</html>

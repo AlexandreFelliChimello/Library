@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+</head>
+<body>
+<h1>Lista de livros</h1>
+<h2 th:text = "'Quantidade de livros:' + ${totalBooks}">Quantidade total</h2>
+
+<ul>
+    <li th:insert="~{fragments/book/bookDetails :: bookDetails(${book})}"
+        th:each="book : ${books}">
+    </li>
+</ul>
+</body>
+</html>
